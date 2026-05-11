@@ -1,0 +1,66 @@
+body{
+
+    font-family: Arial, sans-serif;
+
+    background-color: #f6edf7;
+
+    margin: 0;
+
+    padding: 20px;
+}
+
+/* TITULO */
+
+h1{
+
+    text-align: center;
+
+    color: #333;
+}
+
+/* CUADRO DE RESULTADOS */
+
+.contenedor{
+
+    width: 60%;
+
+    margin: auto;
+
+    background-color: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    box-shadow: 0px 0px 10px gray;
+}
+
+/* TEXTO */
+
+p{
+
+    font-size: 18px;
+}
+
+/* COLORES DEL RENDIMIENTO */
+
+.bajo{
+
+    color: rgb(240, 164, 114);
+
+    font-weight: bold;
+}
+
+.aceptable{
+
+    color: rgb(236, 207, 126);
+
+    font-weight: bold;
+}
+
+.excelente{
+
+    color: rgb(202, 229, 151);
+
+    font-weight: bold;
+}
